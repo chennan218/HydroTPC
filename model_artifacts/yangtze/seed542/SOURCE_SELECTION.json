@@ -1,0 +1,318 @@
+{
+  "seed": 542,
+  "step": 30,
+  "off": {
+    "rows": [
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 85.91994931022458,
+        "ap": 94.54958169303997
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 81.0161426948016,
+        "ap": 88.89305824210501
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 77.3215672737036,
+        "ap": 75.16593824433151
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 85.52663881287208,
+        "ap": 91.86137127472333
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 74.02509255930433,
+        "ap": 76.90032891233247
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 79.1290225993343,
+        "ap": 93.73621372873959
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 72.48691768974878,
+        "ap": 89.51042100929408
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 81.02400516927206,
+        "ap": 92.00648630131634
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 70.14820796403892,
+        "ap": 93.08529122135
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 78.86214861217799,
+        "ap": 92.00648630131634
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 83.97807401308192,
+        "ap": 81.01302480473063
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 92.03573310408852,
+        "ap": 94.93245045187557
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 65.76633718732452,
+        "ap": 87.19545179274697
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 71.63332030081249,
+        "ap": 63.378206360357716
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 72.61984994124441,
+        "ap": 87.19545179274697
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 75.38016387967178,
+        "ap": 72.43667895142552
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 63.98280193196584,
+        "ap": 44.56546817527584
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 68.72409440725701,
+        "ap": 48.314858383364026
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 71.63543893034614,
+        "ap": 42.980390046969205
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 64.5057899888613,
+        "ap": 38.97470694689429
+      }
+    ],
+    "missing_macro_f1": 74.45713041048873,
+    "missing_ap": 75.43539784106248,
+    "selection_score": [
+      74.9462641257756,
+      75.43539784106248,
+      74.45713041048873
+    ],
+    "source_recalibrated_thresholds": {
+      "0.0": -1.0582833886146545,
+      "0.5": -1.0278467535972595,
+      "0.7": -0.999517947435379
+    }
+  },
+  "on": {
+    "rows": [
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 90.43800348347159,
+        "ap": 98.72420162202982
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 90.43800348347159,
+        "ap": 96.92347615882305
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 90.37194931018821,
+        "ap": 98.05850848171752
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 94.43050637981752,
+        "ap": 98.60977454893775
+      },
+      {
+        "basin": "CN_PEARL_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 89.41286791722615,
+        "ap": 97.81733182989858
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 97.29027913298025,
+        "ap": 99.77989332353275
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 97.36376711281454,
+        "ap": 99.87114181530843
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 95.3441049748558,
+        "ap": 99.76598352391095
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 98.40955539104415,
+        "ap": 99.95096382451484
+      },
+      {
+        "basin": "CN_TAIHU_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 95.25446004385931,
+        "ap": 99.7496805363189
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 89.8363559639503,
+        "ap": 95.08193423288198
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 98.98439684902851,
+        "ap": 99.90674049713274
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 98.85931835520012,
+        "ap": 99.3427103595233
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 84.56089115953932,
+        "ap": 90.44181103787257
+      },
+      {
+        "basin": "CN_YELLOW_RIVER",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 99.34224815531269,
+        "ap": 99.3514470952854
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.0,
+        "mask_seed": 0,
+        "macro_f1": 92.2527172365061,
+        "ap": 96.14726768523236
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610803,
+        "macro_f1": 92.23148230378071,
+        "ap": 96.86102658309416
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.5,
+        "mask_seed": 202610804,
+        "macro_f1": 96.21206864424703,
+        "ap": 98.64426375579237
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610803,
+        "macro_f1": 95.7140914057119,
+        "ap": 98.13272887146012
+      },
+      {
+        "basin": "CN_YISHUSI_NETWORK",
+        "removal": 0.7,
+        "mask_seed": 202610804,
+        "macro_f1": 93.98967509379239,
+        "ap": 98.02246349620009
+      }
+    ],
+    "missing_macro_f1": 94.43246166124312,
+    "missing_ap": 98.21562827598692,
+    "selection_score": [
+      96.32404496861503,
+      98.21562827598692,
+      94.43246166124312
+    ],
+    "source_recalibrated_thresholds": {
+      "0.0": -0.9377892315387726,
+      "0.5": -0.9672629833221436,
+      "0.7": -1.0304766297340393
+    }
+  },
+  "adapter_sha256": "baeaf21851e78abd2748985761e03be0cf69568e40fdde43e475dbbdbce0c788",
+  "protocol_sha256": "1850450528eaf477f403f678625b7d94d02fff0bb81194588bd60b825d59deb0"
+}
