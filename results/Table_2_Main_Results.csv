@@ -1,0 +1,9 @@
+method,target,candidate_count,seed_count,missing_macro_f1_mean_percent,missing_macro_f1_sample_sd_pp,missing_ap_mean_percent,missing_ap_sample_sd_pp,complete_macro_f1_mean_percent,complete_ap_mean_percent,public_verification_scope
+SubGNN,First external target / CN_HYBAS_4060667920,135,10,70.006,8.137,80.349,8.996,86.053,94.960,manuscript transcription; original per-seed inputs absent
+GLASS,First external target / CN_HYBAS_4060667920,135,10,64.490,9.548,83.419,5.029,76.353,90.523,manuscript transcription; original per-seed inputs absent
+GraphGPS,First external target / CN_HYBAS_4060667920,135,10,79.537,2.284,89.402,3.329,93.228,98.975,S3 per-seed missing means/SDs and S2 AP mean
+WLKS,First external target / CN_HYBAS_4060667920,135,10,60.728,0.000,92.464,0.000,72.063,97.275,S2 missing AP mean; other cells manuscript transcription
+GPEN,First external target / CN_HYBAS_4060667920,135,10,76.850,6.358,91.759,3.710,89.746,99.196,manuscript transcription; original per-seed inputs absent
+GCN,First external target / CN_HYBAS_4060667920,135,10,77.400,3.962,92.041,2.050,91.229,98.110,manuscript transcription; original per-seed inputs absent
+MLP,First external target / CN_HYBAS_4060667920,135,10,70.625,10.114,89.689,3.070,92.059,98.864,manuscript transcription; original per-seed inputs absent
+HydroTPC,First external target / CN_HYBAS_4060667920,135,10,86.648,5.424,96.907,0.698,97.154,99.940,S3 per-seed missing means/SDs and S2 AP mean

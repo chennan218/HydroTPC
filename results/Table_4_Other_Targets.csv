@@ -1,0 +1,10 @@
+target,candidate_count,method,seed_count,missing_macro_f1_mean_percent,missing_macro_f1_sample_sd_pp,missing_ap_mean_percent,missing_ap_sample_sd_pp,public_verification_scope
+Liaohe,59,GraphGPS,10,48.390,7.895,53.095,7.492,S2 AP aggregate; remaining cells manuscript transcription
+Liaohe,59,WLKS,10,66.574,0.000,78.886,0.000,S2 AP aggregate; remaining cells manuscript transcription
+Liaohe,59,HydroTPC,10,56.954,2.620,59.315,5.872,S2 AP aggregate; remaining cells manuscript transcription
+Medium scale,688,GraphGPS,10,64.340,4.848,94.083,0.901,S3 per-seed missing means/SDs; S2 AP aggregate
+Medium scale,688,WLKS,10,49.183,0.000,95.197,0.000,S2 AP aggregate; remaining cells manuscript transcription
+Medium scale,688,HydroTPC,10,66.381,6.235,97.393,1.555,S3 per-seed missing means/SDs; S2 AP aggregate
+Yangtze,"16,884",GraphGPS,10,65.764,4.458,92.597,1.380,S2 AP aggregate; remaining cells manuscript transcription
+Yangtze,"16,884",WLKS,10,54.730,0.000,83.753,0.000,S2 AP aggregate; remaining cells manuscript transcription
+Yangtze,"16,884",HydroTPC,10,66.274,4.395,93.133,1.346,S2 AP aggregate; remaining cells manuscript transcription

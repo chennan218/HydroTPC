@@ -1,0 +1,112 @@
+{
+  "hidden": 64,
+  "dropout": 0.15,
+  "node_layers": 2,
+  "candidate_layers": 2,
+  "threads": 2,
+  "gpu_workers_per_device": 2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "training_mask_seeds": [
+    202610801,
+    202610802
+  ],
+  "training_removals": [
+    0.3,
+    0.5,
+    0.7,
+    0.8
+  ],
+  "selection_mask_seeds": [
+    202610803,
+    202610804
+  ],
+  "selection_removals": [
+    0.5,
+    0.7
+  ],
+  "reserved_mask_seeds": [
+    202610805,
+    202610806
+  ],
+  "classification_weight": 0.35,
+  "macro_f1_weight": 0.85,
+  "rank_weight": 0.35,
+  "rank_candidates": 96,
+  "reconstruction_weight": 0.1,
+  "consistency_weight": 0.03,
+  "domain_uniform_mix": 0.35,
+  "maximum_domain_weight": 0.4,
+  "group_dro_eta": 0.18,
+  "cvar_weight": 0.22,
+  "budget_fraction": 0.1,
+  "models": [
+    "subgnn",
+    "glass",
+    "graphgps",
+    "wlks",
+    "gpen",
+    "gcn",
+    "mlp",
+    "hydrotpc"
+  ],
+  "seeds": [
+    42,
+    142,
+    242,
+    342,
+    442,
+    542,
+    642,
+    742,
+    842,
+    942
+  ],
+  "updates": 200,
+  "selection_interval": 10,
+  "evaluation_modes": [
+    "station"
+  ],
+  "selection_modes": [
+    "station"
+  ],
+  "source_train_years": [
+    2012,
+    2013,
+    2014
+  ],
+  "source_validation_year": 2015,
+  "source_formal_freeze": true,
+  "wlks_k": [
+    0,
+    1,
+    2
+  ],
+  "wlks_depths": [
+    2,
+    3
+  ],
+  "wlks_C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "wlks_kernel_weights": [
+    0.45,
+    0.45,
+    0.1
+  ],
+  "glass_candidate_batch": 16,
+  "formal_models": [
+    "subgnn",
+    "glass",
+    "graphgps",
+    "wlks",
+    "gpen",
+    "gcn",
+    "mlp",
+    "hydrotpc"
+  ],
+  "paper_model_name": "HydroTPC"
+}

@@ -1,0 +1,9 @@
+target,overlap_groups,valid_draws,rng_seed,metric,delta_order,paired_delta_mean,CI95_low,CI95_high,source_json
+First external target (135),30,5000,20261123,macro_f1,v5 minus graphgps,7.110922,2.276944,12.950108,HydroTPC_S3_135_GroupBootstrap_5000.json
+First external target (135),30,5000,20261123,ap,v5 minus graphgps,7.504040,2.677388,14.102434,HydroTPC_S3_135_GroupBootstrap_5000.json
+First external target (135),30,5000,20261123,mcc,v5 minus graphgps,0.116528,0.043246,0.199095,HydroTPC_S3_135_GroupBootstrap_5000.json
+First external target (135),30,5000,20261123,balanced_accuracy,v5 minus graphgps,6.655292,2.472963,11.184358,HydroTPC_S3_135_GroupBootstrap_5000.json
+Frozen 688 consistency replay,69,5000,20261123,macro_f1,HydroTPC_scale_aware minus global_topology_anchor,2.040385,0.992277,3.086799,HydroTPC_S3_688_GroupBootstrap_5000.json
+Frozen 688 consistency replay,69,5000,20261123,ap,HydroTPC_scale_aware minus global_topology_anchor,3.310219,1.642470,5.575929,HydroTPC_S3_688_GroupBootstrap_5000.json
+Frozen 688 consistency replay,69,5000,20261123,mcc,HydroTPC_scale_aware minus global_topology_anchor,0.049068,0.026985,0.071005,HydroTPC_S3_688_GroupBootstrap_5000.json
+Frozen 688 consistency replay,69,5000,20261123,balanced_accuracy,HydroTPC_scale_aware minus global_topology_anchor,2.722142,1.545791,3.929036,HydroTPC_S3_688_GroupBootstrap_5000.json

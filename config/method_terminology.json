@@ -1,0 +1,33 @@
+{
+  "method": {
+    "short_name": "HydroTPC",
+    "english": "Hydrological Topology-aware Propagation and Consistency Network",
+    "chinese": "水文拓扑感知传播与一致性网络"
+  },
+  "modules": {
+    "candidate_scale_aware_coordinator": {
+      "english": "Candidate-Scale-Aware Coordinator",
+      "chinese": "候选规模感知协调器"
+    },
+    "directional_hydrological_encoding_branch": {
+      "english": "Directional Hydrological Encoding Branch",
+      "chinese": "有向水文结构编码分支"
+    },
+    "global_topology_interaction_branch": {
+      "english": "Global Topology Interaction Branch",
+      "chinese": "全局拓扑交互增强分支"
+    },
+    "directional_structural_residual_injection": {
+      "english": "Directional Structural Residual Injection",
+      "chinese": "方向结构残差注入"
+    },
+    "candidate_coverage_consistency_calibration": {
+      "english": "Candidate-Coverage Consistency Calibration",
+      "chinese": "候选覆盖一致性校准"
+    },
+    "cross_source_stability_constraint": {
+      "english": "Cross-Source Stability Constraint",
+      "chinese": "跨源稳定性约束"
+    }
+  }
+}

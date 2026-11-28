@@ -1,0 +1,277 @@
+{
+  "protocol": "core",
+  "target": "CN_HYBAS_4060667920",
+  "report_sha256": "25b0fa8151141165a5a6e9425c5b54b85c620a02ebd998c36ac4dd519d535974",
+  "prediction_lock_sha256": "8aba7a45ede6b61401892552b863a809d300665c462c4c0bc266cb7f465c6354",
+  "candidate_count": 135,
+  "overlap_group_count": 30,
+  "seeds": [
+    42,
+    142,
+    242,
+    342,
+    442,
+    542,
+    642,
+    742,
+    842,
+    942
+  ],
+  "cases": [
+    {
+      "removal": 0.5,
+      "mask_seed": 202610805
+    },
+    {
+      "removal": 0.5,
+      "mask_seed": 202610806
+    },
+    {
+      "removal": 0.7,
+      "mask_seed": 202610805
+    },
+    {
+      "removal": 0.7,
+      "mask_seed": 202610806
+    }
+  ],
+  "metric_units": {
+    "macro_f1": "percent",
+    "ap": "percent",
+    "mcc": "unit interval",
+    "balanced_accuracy": "percent"
+  },
+  "group_bootstrap": {
+    "resamples_requested": 5000,
+    "resamples_used": 5000,
+    "one_class_rejected": 0,
+    "random_seed": 20261123,
+    "method": "paired percentile, sample overlap groups with replacement; preserve candidate weights; fixed predictions and thresholds; same group draw for both arms, all seeds and views; recompute metrics"
+  },
+  "point_estimate": {
+    "graphgps": {
+      "macro_f1": 79.53735233873107,
+      "ap": 89.40247038985163,
+      "mcc": 0.6616421028070198,
+      "balanced_accuracy": 80.22256780704001
+    },
+    "v5": {
+      "macro_f1": 86.64827427825564,
+      "ap": 96.90651070354929,
+      "mcc": 0.7781696980993498,
+      "balanced_accuracy": 86.877859486456
+    }
+  },
+  "per_seed": {
+    "42": {
+      "graphgps": {
+        "macro_f1": 80.55364532136956,
+        "ap": 91.0499399769392,
+        "mcc": 0.6708156035678691,
+        "balanced_accuracy": 81.02768342831699
+      },
+      "v5": {
+        "macro_f1": 87.87217420503278,
+        "ap": 97.48400274495143,
+        "mcc": 0.7987449791594651,
+        "balanced_accuracy": 87.49465814868464
+      }
+    },
+    "142": {
+      "graphgps": {
+        "macro_f1": 75.79156589019394,
+        "ap": 89.77395093828943,
+        "mcc": 0.6197244172451214,
+        "balanced_accuracy": 77.46040720759235
+      },
+      "v5": {
+        "macro_f1": 90.85182796625733,
+        "ap": 97.57420970058023,
+        "mcc": 0.8407069437785648,
+        "balanced_accuracy": 90.25373931870233
+      }
+    },
+    "242": {
+      "graphgps": {
+        "macro_f1": 81.8367191568544,
+        "ap": 97.38433997467578,
+        "mcc": 0.6817380310351697,
+        "balanced_accuracy": 82.19142778570047
+      },
+      "v5": {
+        "macro_f1": 77.53628253461603,
+        "ap": 96.10221879273298,
+        "mcc": 0.66591137722924,
+        "balanced_accuracy": 79.34829061912748
+      }
+    },
+    "342": {
+      "graphgps": {
+        "macro_f1": 78.12415813535641,
+        "ap": 87.15905399220058,
+        "mcc": 0.6370396011683801,
+        "balanced_accuracy": 78.33647551953608
+      },
+      "v5": {
+        "macro_f1": 81.25797133547135,
+        "ap": 95.91910785363413,
+        "mcc": 0.6699190661854443,
+        "balanced_accuracy": 82.19205633956986
+      }
+    },
+    "442": {
+      "graphgps": {
+        "macro_f1": 81.5006320257804,
+        "ap": 90.035396309145,
+        "mcc": 0.6678982035986555,
+        "balanced_accuracy": 81.76769096244988
+      },
+      "v5": {
+        "macro_f1": 93.4311041583517,
+        "ap": 97.22145402400417,
+        "mcc": 0.87859525324591,
+        "balanced_accuracy": 93.05099924416886
+      }
+    },
+    "542": {
+      "graphgps": {
+        "macro_f1": 81.59750720564935,
+        "ap": 89.98343116905554,
+        "mcc": 0.6617600048816917,
+        "balanced_accuracy": 81.70924450923461
+      },
+      "v5": {
+        "macro_f1": 90.9150866355692,
+        "ap": 96.64544798106117,
+        "mcc": 0.8405545867297247,
+        "balanced_accuracy": 90.49868023634798
+      }
+    },
+    "642": {
+      "graphgps": {
+        "macro_f1": 78.5622164758899,
+        "ap": 89.29947657017999,
+        "mcc": 0.6598495711450558,
+        "balanced_accuracy": 79.6262254158921
+      },
+      "v5": {
+        "macro_f1": 86.38096738440896,
+        "ap": 96.02973564644527,
+        "mcc": 0.7606843478243651,
+        "balanced_accuracy": 86.96314104585642
+      }
+    },
+    "742": {
+      "graphgps": {
+        "macro_f1": 79.3350605395261,
+        "ap": 86.67704976485845,
+        "mcc": 0.6804186285826488,
+        "balanced_accuracy": 80.12820509495674
+      },
+      "v5": {
+        "macro_f1": 81.0578478012593,
+        "ap": 96.8373240699307,
+        "mcc": 0.7102727130574917,
+        "balanced_accuracy": 81.9364316228953
+      }
+    },
+    "842": {
+      "graphgps": {
+        "macro_f1": 76.29603488559509,
+        "ap": 85.58546661457129,
+        "mcc": 0.6399076561625716,
+        "balanced_accuracy": 77.82883981193825
+      },
+      "v5": {
+        "macro_f1": 92.4927093387621,
+        "ap": 97.69651880223394,
+        "mcc": 0.8601661791420108,
+        "balanced_accuracy": 92.29166665359584
+      }
+    },
+    "942": {
+      "graphgps": {
+        "macro_f1": 81.77598375109565,
+        "ap": 87.07659858860097,
+        "mcc": 0.6972693106830354,
+        "balanced_accuracy": 82.14947833478253
+      },
+      "v5": {
+        "macro_f1": 84.68677142282763,
+        "ap": 97.55508741991883,
+        "mcc": 0.7561415346412819,
+        "balanced_accuracy": 84.74893163561143
+      }
+    }
+  },
+  "confidence_95_percent": {
+    "graphgps": {
+      "macro_f1": [
+        72.89371282432995,
+        85.38084608249635
+      ],
+      "ap": [
+        81.84505281768558,
+        94.75220629268303
+      ],
+      "mcc": [
+        0.5734137575312674,
+        0.7476756340486669
+      ],
+      "balanced_accuracy": [
+        75.81395204538721,
+        85.06854567643342
+      ]
+    },
+    "v5": {
+      "macro_f1": [
+        82.80384351424553,
+        89.64182532820563
+      ],
+      "ap": [
+        93.91299151611608,
+        98.84939141792051
+      ],
+      "mcc": [
+        0.7290184552339121,
+        0.8224317591251434
+      ],
+      "balanced_accuracy": [
+        84.30406112703295,
+        89.45464410388603
+      ]
+    }
+  },
+  "paired_delta": {
+    "macro_f1": {
+      "mean": 7.110921939524573,
+      "confidence_95_percent": [
+        2.2769442046481765,
+        12.950107938527893
+      ]
+    },
+    "ap": {
+      "mean": 7.504040313697658,
+      "confidence_95_percent": [
+        2.6773879539132595,
+        14.102434044140658
+      ]
+    },
+    "mcc": {
+      "mean": 0.11652759529232992,
+      "confidence_95_percent": [
+        0.043246071041212114,
+        0.19909531218516388
+      ]
+    },
+    "balanced_accuracy": {
+      "mean": 6.6552916794159955,
+      "confidence_95_percent": [
+        2.472962986147448,
+        11.184357744162702
+      ]
+    }
+  },
+  "delta_order": "v5 minus graphgps",
+  "interpretation": "Post-score conditional overlap-group resampling; not a confidence interval over independent pollution events or new basins."
+}

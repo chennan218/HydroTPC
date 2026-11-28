@@ -1,0 +1,129 @@
+{
+  "status": "STRUCTURAL_PASS_REVIEW_REQUIRED",
+  "target": "CN_HYBAS_4060667920",
+  "source_basins": [
+    "CN_PEARL_RIVER",
+    "CN_TAIHU_NETWORK",
+    "CN_YELLOW_RIVER",
+    "CN_YISHUSI_NETWORK"
+  ],
+  "files": {
+    "CN_PEARL_RIVER": {
+      "path": "data/CN_PEARL_RIVER.npz",
+      "sha256": "dc13a1da985783a5bfdb68e6c02e1a71c2df66d2e7d739b9139b371d916f3ca6",
+      "candidate_years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "candidate_counts_by_year": {
+        "2012": 749,
+        "2013": 983,
+        "2014": 523,
+        "2015": 433
+      },
+      "node_count": 1740,
+      "station_slots": 10,
+      "candidate_count": 2688,
+      "median_candidate_nodes": 6.0,
+      "min_candidate_nodes": 2,
+      "problems": [],
+      "target_labels_read": false
+    },
+    "CN_TAIHU_NETWORK": {
+      "path": "data/CN_TAIHU_NETWORK.npz",
+      "sha256": "5b4d6d77a2c2fe05aeb5c1260eecbc1add7f29644347eae131ae197f80944705",
+      "candidate_years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "candidate_counts_by_year": {
+        "2012": 878,
+        "2013": 319,
+        "2014": 601,
+        "2015": 671
+      },
+      "node_count": 2004,
+      "station_slots": 12,
+      "candidate_count": 2469,
+      "median_candidate_nodes": 8.0,
+      "min_candidate_nodes": 2,
+      "problems": [],
+      "target_labels_read": false
+    },
+    "CN_YELLOW_RIVER": {
+      "path": "data/CN_YELLOW_RIVER.npz",
+      "sha256": "32868afa3131243d2dc3a56b47c3ce74dad5acc545f31f2a67d7a4f1e5eff3ae",
+      "candidate_years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "candidate_counts_by_year": {
+        "2012": 1039,
+        "2013": 1092,
+        "2014": 877,
+        "2015": 322
+      },
+      "node_count": 2670,
+      "station_slots": 15,
+      "candidate_count": 3330,
+      "median_candidate_nodes": 6.0,
+      "min_candidate_nodes": 2,
+      "problems": [],
+      "target_labels_read": false
+    },
+    "CN_YISHUSI_NETWORK": {
+      "path": "data/CN_YISHUSI_NETWORK.npz",
+      "sha256": "706e7d9eebb23f0f7174b89179d4168c9ac2355501810117ea678c200759ff23",
+      "candidate_years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "candidate_counts_by_year": {
+        "2012": 569,
+        "2013": 644,
+        "2014": 913,
+        "2015": 469
+      },
+      "node_count": 1780,
+      "station_slots": 10,
+      "candidate_count": 2595,
+      "median_candidate_nodes": 6.0,
+      "min_candidate_nodes": 2,
+      "problems": [],
+      "target_labels_read": false
+    },
+    "CN_HYBAS_4060667920": {
+      "path": "data/CN_HYBAS_4060667920.npz",
+      "sha256": "51e4c671bff484db2ddd9910836b8c0b37a3cbac3b442753d5fba9595f39d379",
+      "candidate_years": [
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "candidate_counts_by_year": {
+        "2012": 125,
+        "2013": 102,
+        "2014": 74,
+        "2015": 135
+      },
+      "node_count": 1001,
+      "station_slots": 7,
+      "candidate_count": 436,
+      "median_candidate_nodes": 5.0,
+      "min_candidate_nodes": 3,
+      "problems": [],
+      "target_labels_read": false
+    }
+  },
+  "independence_review": "self-declared evidence; manual geographic review required",
+  "issues": []
+}

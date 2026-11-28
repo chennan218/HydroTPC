@@ -1,0 +1,6 @@
+group,candidates,model,GPU,full_view_ms_mean,full_view_ms_sample_sd,peak_MiB_mean,peak_MiB_sd,source_json
+135/graphgps,135,graphgps,NVIDIA GeForce RTX 3090,297.022825,18.176840,12.280273,0.000000,source-code evidence/compute/multiscale_compute_summary.json
+135/v5,135,v5,NVIDIA GeForce RTX 3090,68.846661,6.954792,14.374512,0.000000,source-code evidence/compute/multiscale_compute_summary.json
+16884/hydrotpc_structural_residual,16884,hydrotpc_structural_residual,NVIDIA GeForce RTX 3090,1488.119767,18.240294,1380.878906,0.000000,source-code evidence/compute/multiscale_compute_summary.json
+688/graphgps,688,graphgps,NVIDIA GeForce RTX 3090,446.445412,18.305710,59.784668,0.000000,source-code evidence/compute/multiscale_compute_summary.json
+688/hydrotpc,688,hydrotpc,NVIDIA GeForce RTX 3090,171.840565,2.920230,71.222656,0.000000,source-code evidence/compute/multiscale_compute_summary.json

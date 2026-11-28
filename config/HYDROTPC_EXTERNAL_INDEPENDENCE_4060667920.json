@@ -1,0 +1,86 @@
+{
+  "target": "CN_HYBAS_4060667920",
+  "scope": "HydroTPC four-source external validation; PGLEN is a separate paper and not a training source",
+  "station_ids": {
+    "CN_PEARL_RIVER": [
+      "3",
+      "51",
+      "72",
+      "104",
+      "110",
+      "117",
+      "136"
+    ],
+    "CN_TAIHU_NETWORK": [
+      "13",
+      "55",
+      "56",
+      "58",
+      "80",
+      "102",
+      "125"
+    ],
+    "CN_YELLOW_RIVER": [
+      "6",
+      "38",
+      "43",
+      "46",
+      "57",
+      "59",
+      "74",
+      "84",
+      "87",
+      "89",
+      "99",
+      "100"
+    ],
+    "CN_YISHUSI_NETWORK": [
+      "25",
+      "45",
+      "90",
+      "92",
+      "130",
+      "132"
+    ],
+    "CN_HYBAS_4060667920": [
+      "36",
+      "65",
+      "66",
+      "86"
+    ]
+  },
+  "catchment_overlap_review": {
+    "method": "Frozen station identities, HydroBASINS level-06 polygon and MAIN_BAS comparison to the four HydroTPC source basins, plus HydroRIVERS original Stage2 connected graph replay",
+    "evidence": "FROZEN_STAGE2_AUDIT.json (weekly SHA-256 4475e6f840edfc685666d0718933eccec6f5be3aaf522534936b9bcd52c53100, HydroBASINS .shp SHA-256 1f72cf98435046129affd805f92d1dae910e431b3efd0fe09c9d54b5407e6c85); FROZEN_BUILD_REPORT.json stage2_geometry_replay PASS; manual catchment and HydroTPC history review still required",
+    "overlaps": {
+      "CN_PEARL_RIVER": false,
+      "CN_TAIHU_NETWORK": false,
+      "CN_YELLOW_RIVER": false,
+      "CN_YISHUSI_NETWORK": false
+    }
+  },
+  "geographic_fields": {
+    "target_HYBAS_ID": "4060667920",
+    "target_MAIN_BAS": "4060009880",
+    "source_MAIN_BAS": {
+      "CN_PEARL_RIVER": [
+        "4060012990"
+      ],
+      "CN_TAIHU_NETWORK": [
+        "4060010150"
+      ],
+      "CN_YELLOW_RIVER": [
+        "4060007850"
+      ],
+      "CN_YISHUSI_NETWORK": [
+        "4060009170"
+      ]
+    },
+    "original_stage2_outlet": 40571763
+  },
+  "limitations": [
+    "Different HydroBASINS MAIN_BAS is evidence of geographic separation under this hydrological data product, not a complete prior-use audit",
+    "PGLEN Upper Yangtze is not a HydroTPC source; separately disclosed geographic relation does not invalidate this four-source contrast",
+    "Confirm no prior HydroTPC model choice or threshold used this target before claiming blind external validation"
+  ]
+}

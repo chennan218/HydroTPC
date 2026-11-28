@@ -1,0 +1,18 @@
+{
+  "method": "HydroTPC",
+  "full_name": "Hydrological Topology-aware Propagation and Consistency Network",
+  "chinese_name": "水文拓扑感知传播与一致性网络",
+  "candidate_scale_threshold": 200,
+  "candidate_scale_derivation": "ceil(ln(2/0.05)/(2*0.1^2)) rounded to a stable operational boundary",
+  "scale_module": "candidate_scale_aware_coordinator",
+  "small_candidate_path": "directional_hydrological_encoding_branch",
+  "large_candidate_path": "global_topology_interaction_branch",
+  "residual_module": "directional_structural_residual_injection",
+  "coverage_module": "candidate_coverage_consistency_calibration",
+  "stability_module": "cross_source_stability_constraint",
+  "source_gain_cv_limit": 0.75,
+  "large_path_coverage_consistency": true,
+  "target_labels_used_for_routing": false,
+  "target_scores_used_for_routing": false,
+  "formal_seeds": [42, 142, 242, 342, 442, 542, 642, 742, 842, 942]
+}

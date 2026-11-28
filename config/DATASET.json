@@ -1,0 +1,9 @@
+{
+  "description": "Original four source-task NPZ; 2012-2014 train, 2015 source selection and retrospective evaluation; no external target data",
+  "files": {
+    "data/CN_PEARL_RIVER.npz": "dc13a1da985783a5bfdb68e6c02e1a71c2df66d2e7d739b9139b371d916f3ca6",
+    "data/CN_TAIHU_NETWORK.npz": "5b4d6d77a2c2fe05aeb5c1260eecbc1add7f29644347eae131ae197f80944705",
+    "data/CN_YELLOW_RIVER.npz": "32868afa3131243d2dc3a56b47c3ce74dad5acc545f31f2a67d7a4f1e5eff3ae",
+    "data/CN_YISHUSI_NETWORK.npz": "706e7d9eebb23f0f7174b89179d4168c9ac2355501810117ea678c200759ff23"
+  }
+}

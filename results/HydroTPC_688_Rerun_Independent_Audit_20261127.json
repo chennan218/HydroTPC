@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "archive_sha256": "f51a8ad9b250f7e50ff54783a814e9651723c2cfe7b1b5492887d6c20b3043c9",
+  "frozen_target_sha256": "787dabf749e89904030560bd6d11d1b02fdddcf93c0b8909fbf8c62bfb1cc6be",
+  "candidate_count": 688,
+  "positive_count": 628,
+  "negative_count": 60,
+  "seed_count": 10,
+  "task_locks_verified": 10,
+  "label_free_thresholds_independently_recomputed": 50,
+  "score_cells_independently_recomputed": 740,
+  "max_absolute_score_discrepancy_pp": 0.0,
+  "source_consistency_enabled_seeds": 9,
+  "old_prediction_sha256_matches": 0,
+  "summary_percent": {
+    "macro_f1": {
+      "anchor": 64.34036948325414,
+      "hydrotpc": 66.38075416956532,
+      "gain_pp": 2.040384686311185,
+      "rerun_minus_legacy_hydrotpc_pp": 0.0,
+      "legacy_hydrotpc": 66.38075416956532,
+      "statistics": {
+        "mean_delta_pp": 2.0403846863111865,
+        "median_delta_pp": 1.553282689178893,
+        "bootstrap_95_percent_ci_pp": [
+          0.9971445720961766,
+          3.225149895864416
+        ],
+        "paired_t_two_sided_p": 0.008065032486478003,
+        "wilcoxon_two_sided_p": 0.007685794055213263,
+        "positive_seed_count": 9,
+        "zero_seed_count": 1,
+        "negative_seed_count": 0
+      }
+    },
+    "ap": {
+      "anchor": 94.08279930258814,
+      "hydrotpc": 97.39301806066939,
+      "gain_pp": 3.3102187580812483,
+      "rerun_minus_legacy_hydrotpc_pp": 2.4034872581069067e-07,
+      "legacy_hydrotpc": 97.39301782032067,
+      "statistics": {
+        "mean_delta_pp": 3.3102187580812354,
+        "median_delta_pp": 3.6176716562294686,
+        "bootstrap_95_percent_ci_pp": [
+          2.4087797614928474,
+          4.021873857687745
+        ],
+        "paired_t_two_sided_p": 3.4176929503768814e-05,
+        "wilcoxon_two_sided_p": 0.007685794055213263,
+        "positive_seed_count": 9,
+        "zero_seed_count": 1,
+        "negative_seed_count": 0
+      }
+    }
+  },
+  "rerun_minus_legacy_pp": {
+    "macro_f1": 0.0,
+    "ap": 2.4034872581069067e-07
+  },
+  "historical_raw_predictions_recovered": false,
+  "scope": "New replay on the same frozen target and expert-checkpoint hashes; it does not recover historical raw prediction bytes."
+}

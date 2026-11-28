@@ -1,0 +1,9 @@
+{
+  "hydrobasins_ids": [
+    "4060006520",
+    "4060667920",
+    "4060883040"
+  ],
+  "station_ids": [],
+  "note": "Before the freeze, add every HYBAS_ID and station ID ever opened during HydroTPC development, including discarded experiments. Do not remove the built-in source and known-target exclusions."
+}

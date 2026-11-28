@@ -1,0 +1,5 @@
+target,candidates,raw_positive,raw_negative,overlap_groups,weighted_positive_percent,graphgps_AP_percent,wlks_AP_percent,hydrotpc_AP_percent,hydro_minus_graphgps_AP_pp,hydro_minus_wlks_AP_pp,target_sha256,evidence_scope
+Liaohe,59,26,33,22,32.575758,53.095,78.886,59.315,6.22,-19.571,2f8658fcf73e22697a6a74f8faee5f10bfbee4829ad0186b29c66f333d855f20,AP means and paired margins from locked manuscript tables; counts/prevalence from frozen NPZ
+First external target,135,88,47,30,43.333333,89.402,92.464,96.907,7.504,4.443,51e4c671bff484db2ddd9910836b8c0b37a3cbac3b442753d5fba9595f39d379,AP means and paired margins from locked manuscript tables; counts/prevalence from frozen NPZ
+688 frozen replay,688,628,60,69,73.044420,94.083,95.197,97.393,3.31,2.196,787dabf749e89904030560bd6d11d1b02fdddcf93c0b8909fbf8c62bfb1cc6be,AP means and paired margins from locked manuscript tables; counts/prevalence from frozen NPZ
+Yangtze,16884,15117,1767,788,74.847506,92.597,83.753,93.133,0.537,9.38,116d254337d33ac319b592f9ea907087c01db2f0b2cbd4762a22b080427f259b,AP means and paired margins from locked manuscript tables; counts/prevalence from frozen NPZ

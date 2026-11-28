@@ -1,0 +1,36 @@
+{
+  "subgnn": {
+    "repository": "https://github.com/mims-harvard/SubGNN",
+    "commit": "eae0848b823cade135428b0ac264b7caa31862a1"
+  },
+  "glass": {
+    "repository": "https://github.com/Xi-yuanWang/GLASS",
+    "commit": "71c7502c3ceb506e767b48af8a288cffef275503"
+  },
+  "wlks": {
+    "repository": "https://github.com/dongkwan-kim/S2N",
+    "commit": "159e754986c63f362c952de80e06c2a309c551d4"
+  },
+  "graphgps": {
+    "repository": "https://github.com/rampasek/GraphGPS",
+    "commit": "28015707cbab7f8ad72bed0ee872d068ea59c94b"
+  },
+  "gcn": {
+    "repository": "https://github.com/tkipf/pygcn",
+    "commit": "1600b5b748b3976413d1e307540ccc62605b4d6d",
+    "note": "Author-maintained PyTorch GCN; repository explicitly distinguishes this from exact TensorFlow paper reproduction."
+  },
+  "gpen_author": {
+    "repository": null,
+    "source_archive": "PGLEN-main-CG-Ready-V32.1-RDG-Final-Frozen(20261024-175822).zip",
+    "source_member": "glen/models.py"
+  },
+  "mlp": {
+    "source": "glass/impl/models.py::MLP",
+    "note": "Generic MLP has no unique official architecture; use author GLASS MLP with pooled raw attributes."
+  },
+  "fastdtw": {
+    "source": "PyPI fastdtw 0.3.4 source distribution",
+    "sdist_sha256": "2350fa6ec36bcad186eaf81f46eff35181baf04e324f522de8aeb43d0243f64f"
+  }
+}

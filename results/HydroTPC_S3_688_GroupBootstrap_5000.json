@@ -1,0 +1,280 @@
+{
+  "protocol": "unified",
+  "target": "midscale_external",
+  "selected_route": "global_topology_structural_path",
+  "report_sha256": "4cf18055d14e61fb8048f78d69a6e07bf7222ebe478040bbe9a5f545ddbf75b0",
+  "prediction_lock_sha256": "e7f99f7ee7405c353ef95cdca768dc1b0b3011d4a25746e4299b3328bb5e71ef",
+  "prediction_seal_reconstructed": false,
+  "prediction_seal_evidence": "original_file",
+  "candidate_count": 688,
+  "overlap_group_count": 69,
+  "seeds": [
+    42,
+    142,
+    242,
+    342,
+    442,
+    542,
+    642,
+    742,
+    842,
+    942
+  ],
+  "cases": [
+    {
+      "removal": 0.5,
+      "mask_seed": 202610805
+    },
+    {
+      "removal": 0.5,
+      "mask_seed": 202610806
+    },
+    {
+      "removal": 0.7,
+      "mask_seed": 202610805
+    },
+    {
+      "removal": 0.7,
+      "mask_seed": 202610806
+    }
+  ],
+  "metric_units": {
+    "macro_f1": "percent",
+    "ap": "percent",
+    "mcc": "unit interval",
+    "balanced_accuracy": "percent"
+  },
+  "group_bootstrap": {
+    "resamples_requested": 5000,
+    "resamples_used": 5000,
+    "one_class_rejected": 0,
+    "random_seed": 20261123,
+    "method": "paired percentile, sample overlap groups with replacement; preserve candidate weights; fixed predictions and thresholds; same group draw for both arms, all seeds and views; recompute metrics"
+  },
+  "point_estimate": {
+    "global_topology_anchor": {
+      "macro_f1": 64.34036948325414,
+      "ap": 94.08279930258814,
+      "mcc": 0.4433403611308516,
+      "balanced_accuracy": 74.24865157978736
+    },
+    "HydroTPC_scale_aware": {
+      "macro_f1": 66.38075416956532,
+      "ap": 97.39301806066939,
+      "mcc": 0.4924080824539236,
+      "balanced_accuracy": 76.97079364147358
+    }
+  },
+  "per_seed": {
+    "42": {
+      "global_topology_anchor": {
+        "macro_f1": 58.47136192304771,
+        "ap": 93.44408795002559,
+        "mcc": 0.40429163042139993,
+        "balanced_accuracy": 71.29489059581867
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 58.9582029607658,
+        "ap": 97.71455073186476,
+        "mcc": 0.41923712241373,
+        "balanced_accuracy": 72.00585939330222
+      }
+    },
+    "142": {
+      "global_topology_anchor": {
+        "macro_f1": 53.767221186432664,
+        "ap": 95.34671958825191,
+        "mcc": 0.36689467902307,
+        "balanced_accuracy": 68.39647705744318
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 54.12925531622126,
+        "ap": 98.90963302890901,
+        "mcc": 0.37414506926489866,
+        "balanced_accuracy": 68.78996249689013
+      }
+    },
+    "242": {
+      "global_topology_anchor": {
+        "macro_f1": 64.67385401242446,
+        "ap": 95.07393070917082,
+        "mcc": 0.4663509375999968,
+        "balanced_accuracy": 75.59010496361317
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 66.30108376071,
+        "ap": 98.74636058097266,
+        "mcc": 0.49607648444741304,
+        "balanced_accuracy": 77.27557398515248
+      }
+    },
+    "342": {
+      "global_topology_anchor": {
+        "macro_f1": 64.23803824124784,
+        "ap": 94.94420130420363,
+        "mcc": 0.44079803545303925,
+        "balanced_accuracy": 74.35346703467884
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 67.02763242253843,
+        "ap": 97.85358616608531,
+        "mcc": 0.5025072390111969,
+        "balanced_accuracy": 77.8073203352664
+      }
+    },
+    "442": {
+      "global_topology_anchor": {
+        "macro_f1": 64.11362992754081,
+        "ap": 93.07841702082698,
+        "mcc": 0.43738372996020825,
+        "balanced_accuracy": 74.0831893607896
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 65.59296555761306,
+        "ap": 95.69007861906094,
+        "mcc": 0.47410333054380027,
+        "balanced_accuracy": 76.10105791816208
+      }
+    },
+    "542": {
+      "global_topology_anchor": {
+        "macro_f1": 65.04915173285751,
+        "ap": 93.72064870470001,
+        "mcc": 0.42946319905216923,
+        "balanced_accuracy": 73.94620291122945
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 65.04915173285751,
+        "ap": 93.72064870470001,
+        "mcc": 0.42946319905216923,
+        "balanced_accuracy": 73.94620291122945
+      }
+    },
+    "642": {
+      "global_topology_anchor": {
+        "macro_f1": 66.85460330287263,
+        "ap": 94.95464219347517,
+        "mcc": 0.5116624171034179,
+        "balanced_accuracy": 77.5482760644781
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 67.3771245373257,
+        "ap": 97.69024563762675,
+        "mcc": 0.5243903124192429,
+        "balanced_accuracy": 78.2026434880169
+      }
+    },
+    "742": {
+      "global_topology_anchor": {
+        "macro_f1": 68.49220766864633,
+        "ap": 92.98690311722227,
+        "mcc": 0.4511221082102455,
+        "balanced_accuracy": 75.39254090666248
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 71.87979068160605,
+        "ap": 97.5800563129727,
+        "mcc": 0.5382775902721126,
+        "balanced_accuracy": 80.28682655016885
+      }
+    },
+    "842": {
+      "global_topology_anchor": {
+        "macro_f1": 68.86962031365879,
+        "ap": 93.83664338608673,
+        "mcc": 0.4750056908102193,
+        "balanced_accuracy": 76.65484487880414
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 72.72378002984217,
+        "ap": 97.86986399782249,
+        "mcc": 0.5720391540714197,
+        "balanced_accuracy": 81.99397895471016
+      }
+    },
+    "942": {
+      "global_topology_anchor": {
+        "macro_f1": 68.87400652381257,
+        "ap": 93.44179905191834,
+        "mcc": 0.4504311836747498,
+        "balanced_accuracy": 75.22652202435592
+      },
+      "HydroTPC_scale_aware": {
+        "macro_f1": 74.76855469617318,
+        "ap": 98.15515682667917,
+        "mcc": 0.5938413230432525,
+        "balanced_accuracy": 83.29851038183713
+      }
+    }
+  },
+  "confidence_95_percent": {
+    "global_topology_anchor": {
+      "macro_f1": [
+        56.63298884941143,
+        70.81976268973301
+      ],
+      "ap": [
+        90.5082846934943,
+        96.74921875606863
+      ],
+      "mcc": [
+        0.3587278163327197,
+        0.5223754571681323
+      ],
+      "balanced_accuracy": [
+        70.6173109528641,
+        77.85483082384422
+      ]
+    },
+    "HydroTPC_scale_aware": {
+      "macro_f1": [
+        58.4528869901789,
+        73.09370110101044
+      ],
+      "ap": [
+        95.75051497930325,
+        98.59588869986763
+      ],
+      "mcc": [
+        0.4049267585703059,
+        0.573615755378252
+      ],
+      "balanced_accuracy": [
+        73.65630306224374,
+        80.337139209
+      ]
+    }
+  },
+  "paired_delta": {
+    "macro_f1": {
+      "mean": 2.040384686311185,
+      "confidence_95_percent": [
+        0.9922768214301739,
+        3.0867986766310023
+      ]
+    },
+    "ap": {
+      "mean": 3.3102187580812483,
+      "confidence_95_percent": [
+        1.642470116795082,
+        5.57592889505495
+      ]
+    },
+    "mcc": {
+      "mean": 0.04906772132307197,
+      "confidence_95_percent": [
+        0.0269845486521108,
+        0.07100457763032139
+      ]
+    },
+    "balanced_accuracy": {
+      "mean": 2.7221420616862133,
+      "confidence_95_percent": [
+        1.545791129898575,
+        3.9290358495438005
+      ]
+    }
+  },
+  "delta_order": "HydroTPC_scale_aware minus global_topology_anchor",
+  "interpretation": "Post-score conditional overlap-group resampling; not a confidence interval over independent pollution events or new basins."
+}
