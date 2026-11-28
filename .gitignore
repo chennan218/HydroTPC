@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+outputs/
+data/*.npz
+*.pt
+*.pth
+*.tar.gz
+*.lock
+*.log
+upstream/
+!model_artifacts/**/*.pt
