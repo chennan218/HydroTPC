@@ -1,0 +1,416 @@
+{
+  "basins_shape_sha256": {
+    ".dbf": "833f92ede67400b2b41249e4a68e7be6233907687984c8d0fcb591c2f7811152",
+    ".prj": "514d90b133d45328d2d8a70e74c01e5cddc18196b90fff7cf818f0f381a11673",
+    ".shp": "1f72cf98435046129affd805f92d1dae910e431b3efd0fe09c9d54b5407e6c85",
+    ".shx": "dfbd78677a63044ab870ea8c8c256af344de98a20ac8ef21e305b9a9fe22bd29"
+  },
+  "candidates": [
+    {
+      "HYBAS_ID": "4060667920",
+      "complete4_weeks_by_year": {
+        "36": {
+          "2012": 50,
+          "2013": 50,
+          "2014": 50,
+          "2015": 38
+        },
+        "65": {
+          "2012": 50,
+          "2013": 51,
+          "2014": 50,
+          "2015": 39
+        },
+        "66": {
+          "2012": 50,
+          "2013": 51,
+          "2014": 50,
+          "2015": 38
+        },
+        "86": {
+          "2012": 48,
+          "2013": 49,
+          "2014": 50,
+          "2015": 39
+        }
+      },
+      "earlier_topology_stored_outlets": 9,
+      "historical_uncompressed_graph_matches": [],
+      "original_stage2_graph": {
+        "acyclic": true,
+        "all_station_paths_reach_outlet": true,
+        "basin_id": "4060667920",
+        "connected": true,
+        "contracted_edge_count": 6,
+        "contracted_node_count": 7,
+        "match_quality_counts": {
+          "A": 4
+        },
+        "matched_station_count": 4,
+        "max_match_distance_km": 1.8418149329828564,
+        "name_zh": "HYBAS_ID 4060667920 geometry-only survey",
+        "outlet_hyriv_id": 40571763,
+        "raw_path_segment_count": 72,
+        "station_count": 4
+      },
+      "original_stage2_matches": [
+        {
+          "distance_km": 1.588468495823918,
+          "hybas_l12": 4121395430,
+          "hyriv_id": 40563308,
+          "main_riv": 40613666,
+          "station_id": 36
+        },
+        {
+          "distance_km": 0.6496046475462214,
+          "hybas_l12": 4120648090,
+          "hyriv_id": 40547538,
+          "main_riv": 40613666,
+          "station_id": 65
+        },
+        {
+          "distance_km": 1.8418149329828564,
+          "hybas_l12": 4120647330,
+          "hyriv_id": 40547408,
+          "main_riv": 40613666,
+          "station_id": 66
+        },
+        {
+          "distance_km": 0.39298007294098597,
+          "hybas_l12": 4120660910,
+          "hyriv_id": 40564167,
+          "main_riv": 40613666,
+          "station_id": 86
+        }
+      ],
+      "original_stage2_nodes": 7,
+      "original_stage2_rejections_before_selection": [],
+      "original_stage2_station_names": [
+        "Sihong Daqu",
+        "Xuzhou Lijiqiao",
+        "Suzhou Yangzhuang",
+        "Suzhou Sixiangongluqiao"
+      ],
+      "polygon_fields": {
+        "MAIN_BAS": "4060009880",
+        "NEXT_DOWN": "4060694190",
+        "PFAF_ID": "434220",
+        "UP_AREA": "9853.8"
+      },
+      "proposed_outlet_hyriv_id": 40571763,
+      "ranked_common_outlets": 9,
+      "shared_main_bas_with_source": [
+        "CN_UPPER_YANGTZE"
+      ],
+      "shared_main_riv_with_source": {
+        "CN_PEARL_RIVER": [],
+        "CN_TAIHU_NETWORK": [],
+        "CN_UPPER_YANGTZE": [
+          40613666
+        ],
+        "CN_YELLOW_RIVER": [],
+        "CN_YISHUSI_NETWORK": []
+      },
+      "source_graph_basins": [
+        "CN_PEARL_RIVER",
+        "CN_TAIHU_NETWORK",
+        "CN_UPPER_YANGTZE",
+        "CN_YELLOW_RIVER",
+        "CN_YISHUSI_NETWORK"
+      ],
+      "source_hybas_l06_by_basin": {
+        "CN_PEARL_RIVER": [
+          "4060012990",
+          "4060970040",
+          "4060971880",
+          "4060972260",
+          "4060972600",
+          "4060976020",
+          "4060987170"
+        ],
+        "CN_TAIHU_NETWORK": [
+          "4060010150"
+        ],
+        "CN_UPPER_YANGTZE": [
+          "4060788450",
+          "4060801370",
+          "4060804580",
+          "4060805770"
+        ],
+        "CN_YELLOW_RIVER": [
+          "4060007850",
+          "4060431380",
+          "4060448990",
+          "4060506700",
+          "4060534090",
+          "4060563950",
+          "4060571960",
+          "4060603740",
+          "4060620090",
+          "4060627620",
+          "4060631960"
+        ],
+        "CN_YISHUSI_NETWORK": [
+          "4060641680",
+          "4060641860",
+          "4060642010"
+        ]
+      },
+      "source_main_bas_by_basin": {
+        "CN_PEARL_RIVER": [
+          "4060012990"
+        ],
+        "CN_TAIHU_NETWORK": [
+          "4060010150"
+        ],
+        "CN_UPPER_YANGTZE": [
+          "4060009880"
+        ],
+        "CN_YELLOW_RIVER": [
+          "4060007850"
+        ],
+        "CN_YISHUSI_NETWORK": [
+          "4060009170"
+        ]
+      },
+      "source_main_riv_by_basin": {
+        "CN_PEARL_RIVER": [
+          41109275
+        ],
+        "CN_TAIHU_NETWORK": [
+          40633341
+        ],
+        "CN_UPPER_YANGTZE": [
+          40613666
+        ],
+        "CN_YELLOW_RIVER": [
+          40417973
+        ],
+        "CN_YISHUSI_NETWORK": [
+          40532802
+        ]
+      },
+      "source_station_id_overlap": [],
+      "station_ids": [
+        "36",
+        "65",
+        "66",
+        "86"
+      ],
+      "status": "GEOMETRY_PASS_HISTORY_REVIEW_REQUIRED",
+      "topology_objective_sum_snap_km": 4.472868149293982,
+      "topology_objective_sum_steps": 94
+    },
+    {
+      "HYBAS_ID": "4060883040",
+      "complete4_weeks_by_year": {
+        "116": {
+          "2012": 0,
+          "2013": 0,
+          "2014": 28,
+          "2015": 39
+        },
+        "126": {
+          "2012": 50,
+          "2013": 51,
+          "2014": 50,
+          "2015": 39
+        },
+        "127": {
+          "2012": 50,
+          "2013": 51,
+          "2014": 50,
+          "2015": 39
+        },
+        "98": {
+          "2012": 0,
+          "2013": 0,
+          "2014": 28,
+          "2015": 39
+        }
+      },
+      "earlier_topology_stored_outlets": 20,
+      "historical_uncompressed_graph_matches": [],
+      "original_stage2_graph": {
+        "acyclic": true,
+        "all_station_paths_reach_outlet": true,
+        "basin_id": "4060883040",
+        "connected": true,
+        "contracted_edge_count": 5,
+        "contracted_node_count": 6,
+        "match_quality_counts": {
+          "A": 4
+        },
+        "matched_station_count": 4,
+        "max_match_distance_km": 1.2060929763009185,
+        "name_zh": "HYBAS_ID 4060883040 geometry-only survey",
+        "outlet_hyriv_id": 40985605,
+        "raw_path_segment_count": 14,
+        "station_count": 4
+      },
+      "original_stage2_matches": [
+        {
+          "distance_km": 0.10467019508257283,
+          "hybas_l12": 4120931800,
+          "hyriv_id": 40992631,
+          "main_riv": 40613666,
+          "station_id": 98
+        },
+        {
+          "distance_km": 1.2060929763009185,
+          "hybas_l12": 4120928550,
+          "hyriv_id": 40980528,
+          "main_riv": 40613666,
+          "station_id": 116
+        },
+        {
+          "distance_km": 1.1530653031938307,
+          "hybas_l12": 4120930360,
+          "hyriv_id": 40974619,
+          "main_riv": 40613666,
+          "station_id": 126
+        },
+        {
+          "distance_km": 0.9261795301854953,
+          "hybas_l12": 4120930360,
+          "hyriv_id": 40983720,
+          "main_riv": 40613666,
+          "station_id": 127
+        }
+      ],
+      "original_stage2_nodes": 6,
+      "original_stage2_rejections_before_selection": [],
+      "original_stage2_station_names": [
+        "Kunming Dinachinanan",
+        "Kunming Luojiaying",
+        "Kunming Xiyuansuidao",
+        "Kunming Guanyinshan"
+      ],
+      "polygon_fields": {
+        "MAIN_BAS": "4060009880",
+        "NEXT_DOWN": "4060847380",
+        "PFAF_ID": "434976",
+        "UP_AREA": "11685.9"
+      },
+      "proposed_outlet_hyriv_id": 40985605,
+      "ranked_common_outlets": 63,
+      "shared_main_bas_with_source": [
+        "CN_UPPER_YANGTZE"
+      ],
+      "shared_main_riv_with_source": {
+        "CN_PEARL_RIVER": [],
+        "CN_TAIHU_NETWORK": [],
+        "CN_UPPER_YANGTZE": [
+          40613666
+        ],
+        "CN_YELLOW_RIVER": [],
+        "CN_YISHUSI_NETWORK": []
+      },
+      "source_graph_basins": [
+        "CN_PEARL_RIVER",
+        "CN_TAIHU_NETWORK",
+        "CN_UPPER_YANGTZE",
+        "CN_YELLOW_RIVER",
+        "CN_YISHUSI_NETWORK"
+      ],
+      "source_hybas_l06_by_basin": {
+        "CN_PEARL_RIVER": [
+          "4060012990",
+          "4060970040",
+          "4060971880",
+          "4060972260",
+          "4060972600",
+          "4060976020",
+          "4060987170"
+        ],
+        "CN_TAIHU_NETWORK": [
+          "4060010150"
+        ],
+        "CN_UPPER_YANGTZE": [
+          "4060788450",
+          "4060801370",
+          "4060804580",
+          "4060805770"
+        ],
+        "CN_YELLOW_RIVER": [
+          "4060007850",
+          "4060431380",
+          "4060448990",
+          "4060506700",
+          "4060534090",
+          "4060563950",
+          "4060571960",
+          "4060603740",
+          "4060620090",
+          "4060627620",
+          "4060631960"
+        ],
+        "CN_YISHUSI_NETWORK": [
+          "4060641680",
+          "4060641860",
+          "4060642010"
+        ]
+      },
+      "source_main_bas_by_basin": {
+        "CN_PEARL_RIVER": [
+          "4060012990"
+        ],
+        "CN_TAIHU_NETWORK": [
+          "4060010150"
+        ],
+        "CN_UPPER_YANGTZE": [
+          "4060009880"
+        ],
+        "CN_YELLOW_RIVER": [
+          "4060007850"
+        ],
+        "CN_YISHUSI_NETWORK": [
+          "4060009170"
+        ]
+      },
+      "source_main_riv_by_basin": {
+        "CN_PEARL_RIVER": [
+          41109275
+        ],
+        "CN_TAIHU_NETWORK": [
+          40633341
+        ],
+        "CN_UPPER_YANGTZE": [
+          40613666
+        ],
+        "CN_YELLOW_RIVER": [
+          40417973
+        ],
+        "CN_YISHUSI_NETWORK": [
+          40532802
+        ]
+      },
+      "source_station_id_overlap": [],
+      "station_ids": [
+        "98",
+        "116",
+        "126",
+        "127"
+      ],
+      "status": "GEOMETRY_PASS_HISTORY_REVIEW_REQUIRED",
+      "topology_objective_sum_snap_km": 3.390008004762817,
+      "topology_objective_sum_steps": 18
+    }
+  ],
+  "limitations": [
+    "MAIN_RIV and HydroBASINS identifiers are evidence of drainage, not formal proof of no prior use",
+    "History search covers uncompressed *_nodes.csv only, not archives or model outputs",
+    "A four-station graph may have inadequate positive and negative weak-label candidates"
+  ],
+  "no_labels_or_model_outputs_read": true,
+  "original_stage2_sha256": "b4cb2601b3739c4a019d07bc38a055dd3ffbe6878d7385a7202a995bc4ad255b",
+  "rivers_shape_sha256": {
+    ".dbf": "676f21c0ffa68f4655d21263067e57a99f05608a03db20cbdd5a3d1904d325ff",
+    ".prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    ".shp": "827e03a8e419b9578d5f246bcce1c93de1a0bd561a9f572fe84606c5d36d31fa",
+    ".shx": "c2627246c48acddb2a9b748964d3e7cbe39b5fdd0c94cbd480f6644a707a6654"
+  },
+  "scan_sha256": "5c9e08b3709a2771667f34d81e7f2ef7c2c077b8cc2f54491ad7c2800090220c",
+  "status": "SOURCE_AND_GEOMETRY_AUDIT_ONLY",
+  "weekly_sha256": "4475e6f840edfc685666d0718933eccec6f5be3aaf522534936b9bcd52c53100"
+}
