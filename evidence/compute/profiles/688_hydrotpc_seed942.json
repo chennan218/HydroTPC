@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "scope": "frozen target deployment; one 2015 held-out view",
+  "scale": 688,
+  "seed": 942,
+  "model": "hydrotpc",
+  "target": "CN_HYBAS_4060000880",
+  "target_sha256": "787dabf749e89904030560bd6d11d1b02fdddcf93c0b8909fbf8c62bfb1cc6be",
+  "target_supervision_read": false,
+  "target_weights_read": false,
+  "selected_checkpoint_retrained": false,
+  "source_calibration_recomputed": false,
+  "structural_residual_enabled": null,
+  "lineage": {
+    "checkpoint": "7aec575d4cd9a788f905cb6bb04a6fedd8b8acd65c0a3c1b0fbd1d7714fbfb21",
+    "run": "d73276cf5871c1399269e6157fe2bc32a3b9c1a2c9554eab70cc3a47e3b8987a"
+  },
+  "historical_training_seconds_recorded": 573.0510857105255,
+  "model_load_ms": 1791.502696,
+  "workload": {
+    "removal": 0.7,
+    "mask_seed": 202610805,
+    "candidate_count": 688,
+    "repeat": 3,
+    "warmup": 1
+  },
+  "environment": {
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.4.1+cu118",
+    "python": "3.9.23"
+  },
+  "repeats": [
+    {
+      "phases_ms": {
+        "feature_load_ms": 123.422407,
+        "view_ms": 1.325324,
+        "prepare_ms": 26.64669,
+        "forward_ms": 14.377551,
+        "decision_ms": 0.034868,
+        "serialize_ms": 1.522633
+      },
+      "total_ms": 167.329473,
+      "output_bytes": 5632,
+      "cuda_peak_allocated_bytes": 74682368
+    },
+    {
+      "phases_ms": {
+        "feature_load_ms": 122.916924,
+        "view_ms": 1.191315,
+        "prepare_ms": 26.091864,
+        "forward_ms": 14.307797,
+        "decision_ms": 0.051212,
+        "serialize_ms": 1.531035
+      },
+      "total_ms": 166.090147,
+      "output_bytes": 5632,
+      "cuda_peak_allocated_bytes": 74682368
+    },
+    {
+      "phases_ms": {
+        "feature_load_ms": 125.227996,
+        "view_ms": 1.184445,
+        "prepare_ms": 26.919124,
+        "forward_ms": 14.527989,
+        "decision_ms": 0.055413,
+        "serialize_ms": 1.520112
+      },
+      "total_ms": 169.435079,
+      "output_bytes": 5632,
+      "cuda_peak_allocated_bytes": 74682368
+    }
+  ]
+}

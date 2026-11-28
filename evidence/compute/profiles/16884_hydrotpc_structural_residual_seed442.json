@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "scope": "frozen target deployment; one 2015 held-out view",
+  "scale": 16884,
+  "seed": 442,
+  "model": "hydrotpc_structural_residual",
+  "target": "CN_YANGTZE_LARGE_NETWORK",
+  "target_sha256": "116d254337d33ac319b592f9ea907087c01db2f0b2cbd4762a22b080427f259b",
+  "target_supervision_read": false,
+  "target_weights_read": false,
+  "selected_checkpoint_retrained": false,
+  "source_calibration_recomputed": false,
+  "structural_residual_enabled": true,
+  "lineage": {
+    "protocol": "1850450528eaf477f403f678625b7d94d02fff0bb81194588bd60b825d59deb0",
+    "v5": "74a9b1e77c7d32a9e7f5219e3c553fbfb725a448029f46139f0d22a9021dca93",
+    "graphgps": "9dec5ab0a3bc05136c1aa7cd2b224aece6291b2e818c428975c320fd67537a99",
+    "adapter": "d3ee011f7c0a62c8851ebc1f4ec6944a2b9c3a941800949d91f50c29d211e50c",
+    "source_selection": "8d01bfd5605a0464367abe5ee505f12c7da7da126c49ed6295758ae6c2a011d7",
+    "source_decision": "00a94b80779da0e483304923395e085843e2d355941302c1cddc16471142e570",
+    "scale_route": "20969b889fadf2e0bfa60fc567af37e5bb20469b946d915b36a4e59e728d5554"
+  },
+  "historical_training_seconds_recorded": null,
+  "model_load_ms": 3761.593642,
+  "workload": {
+    "removal": 0.7,
+    "mask_seed": 202610805,
+    "candidate_count": 16884,
+    "repeat": 3,
+    "warmup": 1
+  },
+  "environment": {
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "torch": "2.4.1+cu118",
+    "python": "3.9.23"
+  },
+  "repeats": [
+    {
+      "phases_ms": {
+        "feature_load_ms": 971.620724,
+        "view_ms": 5.08261,
+        "prepare_forward_ms": 465.0075,
+        "residual_ms": 1.914543,
+        "decision_ms": 0.090361,
+        "serialize_ms": 42.053613
+      },
+      "total_ms": 1485.7693510000001,
+      "output_bytes": 140029,
+      "cuda_peak_allocated_bytes": 1447956480
+    },
+    {
+      "phases_ms": {
+        "feature_load_ms": 985.723174,
+        "view_ms": 4.232445,
+        "prepare_forward_ms": 438.820026,
+        "residual_ms": 1.387431,
+        "decision_ms": 0.093523,
+        "serialize_ms": 38.776744
+      },
+      "total_ms": 1469.033343,
+      "output_bytes": 140017,
+      "cuda_peak_allocated_bytes": 1447956480
+    },
+    {
+      "phases_ms": {
+        "feature_load_ms": 993.547535,
+        "view_ms": 4.926414,
+        "prepare_forward_ms": 448.263998,
+        "residual_ms": 1.423968,
+        "decision_ms": 0.087644,
+        "serialize_ms": 40.001313
+      },
+      "total_ms": 1488.250872,
+      "output_bytes": 140007,
+      "cuda_peak_allocated_bytes": 1447956480
+    }
+  ]
+}
