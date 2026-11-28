@@ -1,0 +1,7 @@
+# Author-generated checkpoints and locked predictions
+
+This directory holds exact copied bytes of 20 protocol-matched `selected.pt` expert checkpoints, 80 locked first-target predictions, 10 new 688 replay predictions, 10 Yangtze predictions, and their retained locks. Every source archive member and SHA-256 is recorded in `ARTIFACT_MANIFEST.json`. Run `python scripts/verify_model_artifacts.py` from the repository root.
+
+These outputs contain model tensors, masked inference logits, opaque candidate IDs (for example `C0000020`), decision thresholds and source-only selection metadata. The prediction NPZs have no target labels, weights or raw monitoring values. The `.pt` checkpoints were loaded for the audit using `torch.load(..., weights_only=True)`; 20 files contained only dictionaries/tensors and source-training metadata, with no server paths found in the checked strings.
+
+These are author-generated experimental outputs provided for verification. The root MIT license covers original HydroTPC source code; the external water-quality and hydrography input data retain their own terms and are not included here. Exact target NPZs needed to rescore all predictions are not bundled. No original historical 688 prediction bytes are claimed here: `replay_688/` contains predictions regenerated on the same frozen target and expert checkpoints under the audited 27 November 2026 replay. Matching target, checkpoints and numerical summaries do not establish byte identity with the historical predictions.
