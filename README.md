@@ -50,3 +50,7 @@ Check model artifact checksums and all 100 prediction locks with `python scripts
 ## Citation and rights
 
 The authors' original code is licensed under [MIT](LICENSE). Third-party source and underlying input datasets are neither bundled nor relicensed. Cite the peer-reviewed article after publication; before then, identify this repository by its public release tag and commit. No DOI is claimed until one exists.
+
+## Frozen build report provenance (30 November 2026 addendum)
+
+The original-byte first-target `config/FROZEN_BUILD_REPORT.json` now accompanies the current `main` branch. Its SHA-256 matches the already published source-target lock. [The provenance note](docs/FROZEN_BUILD_PROVENANCE.md) explains its guarded counts and unresolved historical-use review. It is not a substitute for the restricted input NPZs and is included in the v1.0.1 source snapshot; the v1.0.0 tag remains unchanged.

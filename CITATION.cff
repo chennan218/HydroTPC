@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the HydroTPC article after publication; until then cite this source release by its public commit and version."
 title: "HydroTPC: Cross-Basin Water-Quality Anomaly Subgraph Identification under Missing Monitoring Stations"
 type: software
-version: 1.0.0
+version: 1.0.1
 authors:
   - family-names: Chen
     given-names: Jie
@@ -11,3 +11,4 @@ authors:
   - family-names: Zhao
     given-names: Xiujie
 license: MIT
+repository-code: "https://github.com/chennan218/HydroTPC"
