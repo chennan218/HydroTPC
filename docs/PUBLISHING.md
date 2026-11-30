@@ -1,23 +1,9 @@
-# Publish the HydroTPC repository
+# Publishing the 30 November 2026 provenance update
 
-The ZIP is a transport package. Extract it before publishing: the journal software repository must expose the source tree, not only one compressed file. This package has no GitHub URL or DOI until you create the public repository and an archive issues one.
+The public repository already has a v1.0.0 release. This update adds the original-byte first-target build report and its provenance explanation. Upload the eight files in the accompanying update ZIP to their existing paths on `main`, replacing files with the same names. Do not upload the ZIP as a repository file or alter the v1.0.0 tag.
 
-In PowerShell, after extracting the ZIP and entering its top-level directory:
+After all eight files are committed, download the repository source ZIP from `main` and run `python -m examples.verify_release` from its root; the expected output is `PUBLIC_RELEASE_PASS 349 files`. Then create a **new** GitHub Release with tag `v1.0.1`, target `main`, title `HydroTPC v1.0.1`, and label `None` (not pre-release). Confirm the release tag commit equals the checked `main` commit. GitHub provides source ZIP and tar.gz automatically. A separately attached ZIP is optional.
 
-```powershell
-cd D:\HydroTPC
-python -m examples.verify_release
-git init
-git add .
-git commit -m "Initial HydroTPC submission source and synthetic example"
-git branch -M main
-# Create an empty PUBLIC repository in your own GitHub account, then replace OWNER below.
-git remote add origin https://github.com/OWNER/HydroTPC.git
-git push -u origin main
-git tag v1.0.0
-git push origin v1.0.0
-```
+Update the manuscript's code repository and code availability statements to cite `https://github.com/chennan218/HydroTPC/releases/tag/v1.0.1` and its verified file count. Do not say v1.0.0 contains the new report. If v1.0.1 has not been published, keep the manuscript citation at v1.0.0 and do not claim the addendum is in that tag.
 
-Pushing a tag does not by itself create a GitHub Release. In the public repository, open **Releases → Draft a new release**, select the existing `v1.0.0` tag, and publish the release. Only after that page exists should the manuscript call it “release v1.0.0”. This HydroTPC version is independent of the PGLEN repository's version.
-
-After a real public URL exists, put that exact URL and commit/tag in the manuscript's code availability statement. `CITATION.cff` identifies this prepared source snapshot as version 1.0.0; its repository-code and date-released fields are intentionally omitted until the public release actually exists. A Zenodo DOI is optional and must not be invented. Add a DOI only after an archive issues one. Verify the public repository renders the English README, LICENSE, `examples/`, `hydro_tpc/`, `config/`, `model_artifacts/`, `results/`, `evidence/compute/` and `docs/` as separate files. Keep third-party upstream snapshots and external source/target NPZs out of this repository; their acquisition and terms are documented in `DATA_AVAILABILITY.md` and `THIRD_PARTY_NOTICES.md`.
+The report's `history_status` is `REVIEW_REQUIRED`; this update supplies neither restricted source/target NPZs nor full independent rescores. `CITATION.cff` has the real repository address and prepared version. Add `date-released` only after confirming the actual v1.0.1 publication date. Add a DOI only after one is issued by an archive.

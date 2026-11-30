@@ -6,7 +6,7 @@ This is an explicit inventory of dependencies absent from the public package, no
 | --- | --- | --- |
 | `data/CN_PEARL_RIVER.npz`, `CN_TAIHU_NETWORK.npz`, `CN_YELLOW_RIVER.npz`, `CN_YISHUSI_NETWORK.npz` | Source training and normalization | Original target/source data are held in the private evidence package, with SHA-256 in `config/DATASET.json` |
 | `data/CN_HYBAS_4060667920.npz` and other frozen targets | Historical first target and other reported evaluations | Restricted data; published digests in frozen configs and result provenance |
-| `config/FROZEN_BUILD_REPORT.json` | `main.py check-data` structural provenance check | Historical build report absent from this public tree; obtain the exact audited version through authorized access |
+| `config/FROZEN_BUILD_REPORT.json` | `main.py check-data` structural provenance check | Exact report now included; its frozen hash matches `config/SOURCE_TARGET_LOCK.json`. See `docs/FROZEN_BUILD_PROVENANCE.md`. Original input NPZs remain restricted. |
 | `results/first_basin.tar.gz` | `main.py audit-results`, historical ablation comparison | Locked predictions and labels are in the private archive, not public |
 | Historical first-target baseline checkpoint set and exact target labels | End-to-end retraining or full numerical scoring | Still in the author evidence; 20 matched HydroTPC/GraphGPS experts and 100 locked prediction files are included separately under `model_artifacts/` |
 | `upstream/` SubGNN, GLASS, S2N/WLKS, GraphGPS, PyGCN, GPEN-author source | Official baseline adapters | Not redistributed; use upstream commits and licenses in `config/UPSTREAM.json`; GPEN author file has no verified public URL |
