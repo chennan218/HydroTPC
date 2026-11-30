@@ -1,0 +1,47 @@
+{
+  "status": "DATA_BUILT_HISTORY_REVIEW_REQUIRED",
+  "role": "primary",
+  "basin": "CN_HYBAS_4060667920",
+  "HYBAS_ID": "4060667920",
+  "stage3_candidate_counts": {
+    "2012": {
+      "positive": 60,
+      "negative": 69,
+      "canonical_positive": 8,
+      "canonical_negative": 30,
+      "groups": 38
+    },
+    "2013": {
+      "positive": 54,
+      "negative": 48,
+      "canonical_positive": 9,
+      "canonical_negative": 24,
+      "groups": 33
+    },
+    "2014": {
+      "positive": 8,
+      "negative": 66,
+      "canonical_positive": 1,
+      "canonical_negative": 34,
+      "groups": 35
+    },
+    "2015": {
+      "positive": 92,
+      "negative": 48,
+      "canonical_positive": 13,
+      "canonical_negative": 20,
+      "groups": 33
+    }
+  },
+  "npz_2015_labels_after_source_split_guard": {
+    "0": 47,
+    "1": 88
+  },
+  "npz_2015_ap_defined_only_if_both_classes": true,
+  "npz_sha256": "51e4c671bff484db2ddd9910836b8c0b37a3cbac3b442753d5fba9595f39d379",
+  "prelabel_freeze_sha256": "e43013b4434f28e6776c9da9734bc65e01f1313f7a19106caaec5d40e64b72e6",
+  "stage2_geometry_replay": "PASS",
+  "no_model_fit_or_scores_run": true,
+  "history_status": "REVIEW_REQUIRED: compressed/other prior model and target use not exhaustively audited",
+  "independence_limit": "Shared MAIN_BAS and MAIN_RIV with historical PGLEN CN_UPPER_YANGTZE; no observed station IDs shared with four V5 sources"
+}
